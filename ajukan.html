@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulir Pengajuan Permohonan Dokumen — SIPEDOK</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <div class="shell nav-bar">
+      <a class="wordmark" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="9" fill="#3b2316"/>
+          <path d="M12 9.5h11l5 5v16H12z" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M23 9.5v5h5M15.5 22l3.2 3.2 6.2-6.2" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-copy"><strong>SIPEDOK</strong><small>Layanan Administrasi Akademik</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a class="active" href="ajukan.html" aria-current="page">Ajukan Permohonan</a>
+        <a href="lacak.html">Lacak Permohonan</a>
+        <a class="nav-login" href="login.html">Login Petugas / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell form-page">
+    <div class="page-heading">
+      <p class="eyebrow">PENGAJUAN PERMOHONAN</p>
+      <h1>Formulir Pengajuan Permohonan Dokumen</h1>
+      <p>Lengkapi data pemohon dan unggah berkas persyaratan.</p>
+    </div>
+    <section class="panel application-panel">
+      <h2>Data Pemohon</h2>
+      <p class="panel-description">Seluruh kolom wajib diisi. Berkas harus berformat PDF, JPG, atau PNG dengan ukuran maksimal 2 MB.</p>
+      <form id="application-form" enctype="multipart/form-data">
+        <div class="field">
+          <label for="nama_pemohon">Nama lengkap</label>
+          <input id="nama_pemohon" name="nama_pemohon" maxlength="120" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="nomor_identitas">Nomor identitas (NIM/NIK)</label>
+          <input id="nomor_identitas" name="nomor_identitas" maxlength="40" required>
+        </div>
+        <div class="field">
+          <label for="email_pemohon">Alamat email</label>
+          <input id="email_pemohon" name="email_pemohon" type="email" maxlength="190" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="no_hp">Nomor HP</label>
+          <input id="no_hp" name="no_hp" type="tel" maxlength="30" autocomplete="tel" required>
+        </div>
+        <div class="field">
+          <label for="jenis_dokumen">Jenis dokumen</label>
+          <select id="jenis_dokumen" name="jenis_dokumen" required>
+            <option value="">Pilih jenis dokumen</option>
+            <option>Surat Keterangan Aktif Kuliah</option>
+            <option>Surat Pengantar Penelitian / KP</option>
+            <option>Surat Keterangan Bebas Laboratorium</option>
+            <option>Legalisir Transkrip / Dokumen Akademik</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="berkas">Berkas persyaratan</label>
+          <input id="berkas" name="berkas" type="file" accept=".pdf,.jpg,.jpeg,.png" required>
+          <span class="field-hint">Format PDF, JPG, atau PNG. Ukuran maksimal 2 MB.</span>
+        </div>
+        <p class="form-message hidden" id="application-message" role="alert"></p>
+        <button class="button button-primary button-wide" type="submit" id="submit-application">Kirim Permohonan</button>
+      </form>
+
+      <section id="ticket-result" class="ticket-result hidden" aria-live="polite">
+        <p class="eyebrow">PENGAJUAN BERHASIL</p>
+        <h3>Nomor tiket permohonan</h3>
+        <div class="ticket-code">
+          <strong id="ticket-code"></strong>
+          <button type="button" id="copy-ticket" aria-label="Salin nomor tiket">Salin nomor tiket</button>
+        </div>
+        <p>Simpan nomor tiket ini untuk memantau permohonan.</p>
+        <a id="track-ticket-link" href="lacak.html">Lacak permohonan</a>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <strong>SIPEDOK</strong>
+      <span>Layanan Administrasi Akademik — Program Studi Teknik Komputer</span>
+    </div>
+  </footer>
+  <script type="module" src="js/nav.js"></script>
+  <script type="module" src="js/ajukan.js"></script>
+</body>
+</html>

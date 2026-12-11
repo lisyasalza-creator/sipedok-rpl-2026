@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login Petugas / Administrator — SIPEDOK</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <div class="shell nav-bar">
+      <a class="wordmark" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="9" fill="#3b2316"/>
+          <path d="M12 9.5h11l5 5v16H12z" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M23 9.5v5h5M15.5 22l3.2 3.2 6.2-6.2" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-copy"><strong>SIPEDOK</strong><small>Layanan Administrasi Akademik</small></span>
+      </a>
+      <a class="back-link" href="index.html">Kembali ke beranda</a>
+    </div>
+  </header>
+  <main class="shell form-page login-page">
+    <div class="page-heading">
+      <p class="eyebrow">AKSES PETUGAS</p>
+      <h1>Login Petugas / Administrator</h1>
+      <p>Masukkan username dan kata sandi akun terdaftar.</p>
+    </div>
+    <section class="panel login-panel">
+      <form id="login-form">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Kata sandi</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <p class="form-message hidden" id="login-message" role="alert"></p>
+        <button class="button button-primary button-wide" type="submit">Masuk</button>
+      </form>
+      <p class="panel-description">Halaman ini hanya dapat diakses oleh Petugas dan Administrator.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <strong>SIPEDOK</strong>
+      <span>Layanan Administrasi Akademik — Program Studi Teknik Komputer</span>
+    </div>
+  </footer>
+  <script type="module" src="js/login.js"></script>
+</body>
+</html>

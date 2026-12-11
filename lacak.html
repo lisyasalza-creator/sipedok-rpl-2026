@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lacak Status Permohonan — SIPEDOK</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="subpage">
+  <header class="site-header">
+    <div class="shell nav-bar">
+      <a class="wordmark" href="index.html">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="9" fill="#3b2316"/>
+          <path d="M12 9.5h11l5 5v16H12z" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M23 9.5v5h5M15.5 22l3.2 3.2 6.2-6.2" fill="none" stroke="#f7f3ef" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-copy"><strong>SIPEDOK</strong><small>Layanan Administrasi Akademik</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="ajukan.html">Ajukan Permohonan</a>
+        <a class="active" href="lacak.html" aria-current="page">Lacak Permohonan</a>
+        <a class="nav-login" href="login.html">Login Petugas / Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell form-page tracking-page">
+    <div class="page-heading">
+      <p class="eyebrow">PELACAKAN PERMOHONAN</p>
+      <h1>Lacak Status Permohonan</h1>
+      <p>Masukkan nomor tiket untuk melihat status, catatan petugas, dan riwayat permohonan.</p>
+    </div>
+    <form class="panel tracking-search" id="tracking-form">
+      <label for="ticket-number">Nomor tiket</label>
+      <div class="tracking-controls">
+        <input id="ticket-number" placeholder="Contoh: TIK-2026-0001" required>
+        <button class="button button-primary" type="submit">Cari Tiket</button>
+      </div>
+      <p id="tracking-message" class="form-message hidden" role="alert"></p>
+    </form>
+    <section id="tracking-result" class="panel tracking-result hidden" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-content">
+      <strong>SIPEDOK</strong>
+      <span>Layanan Administrasi Akademik — Program Studi Teknik Komputer</span>
+    </div>
+  </footer>
+  <script type="module" src="js/nav.js"></script>
+  <script type="module" src="js/lacak.js"></script>
+</body>
+</html>
